@@ -1,0 +1,28 @@
+// Nav menu
+nav,
+.nav-links {
+  display: flex;
+}
+
+nav {
+  justify-content: space-around;
+  align-items: center;
+  height: 17vh;
+}
+
+.nav-links,
+a {
+  gap: 2rem;
+  list-style: none;
+  text-decoration: none;
+  text-shadow: 5px 5px 10px rgba(254, 251, 254, 0.4);
+  color: #fefbfe;
+  font-size: clamp(1.5rem, 1rem + 5vw, 1.5rem);
+}
+
+.nav-links a:hover {
+  color: #2a86ff;
+  text-decoration: underline;
+  text-underline-offset: 1rem;
+  text-decoration-color: rgb(42, 134, 255);
+}
